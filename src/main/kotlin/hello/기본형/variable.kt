@@ -1,4 +1,4 @@
-package hello
+package hello.기본형
 
 fun main() {
 

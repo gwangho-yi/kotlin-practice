@@ -1,4 +1,4 @@
-package hello
+package hello.기본형
 
 fun printSorted(vararg items: Int) {
     items.sort()

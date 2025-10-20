@@ -1,4 +1,4 @@
-package hello
+package hello.기본형
 
 /**
 * <h3>when</h3>
