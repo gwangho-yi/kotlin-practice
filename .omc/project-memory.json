@@ -1,0 +1,107 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1775992981175,
+  "projectRoot": "/Users/yi-gwangho/Lab/kotlin-practice",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Kotlin",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "build.gradle.kts"
+        ]
+      }
+    ],
+    "frameworks": [],
+    "packageManager": "gradle",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src"
+    ],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "build": {
+      "path": "build",
+      "purpose": "Build output",
+      "fileCount": 0,
+      "lastAccessed": 1775992981140,
+      "keyFiles": []
+    },
+    "gradle": {
+      "path": "gradle",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1775992981144,
+      "keyFiles": []
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 1,
+      "lastAccessed": 1775992981144,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "src/main/kotlin/hello/dsl/Main.kt",
+      "accessCount": 1,
+      "lastAccessed": 1775993163478,
+      "type": "file"
+    },
+    {
+      "path": "src/main/kotlin/hello/dsl/main.ipynb",
+      "accessCount": 1,
+      "lastAccessed": 1775993167612,
+      "type": "file"
+    },
+    {
+      "path": "src/main/kotlin/hello/함수/함수형프로그래밍/readme.ipynb",
+      "accessCount": 1,
+      "lastAccessed": 1775993773407,
+      "type": "file"
+    },
+    {
+      "path": "src/main/kotlin/hello/함수/수신객체/readme.ipynb",
+      "accessCount": 1,
+      "lastAccessed": 1775993774425,
+      "type": "file"
+    },
+    {
+      "path": "src/main/kotlin/hello/함수/영역함수/readme.ipynb",
+      "accessCount": 1,
+      "lastAccessed": 1775993774455,
+      "type": "file"
+    },
+    {
+      "path": "src/main/kotlin/hello/함수/함수형프로그래밍/연습문제.md",
+      "accessCount": 1,
+      "lastAccessed": 1775993874465,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
