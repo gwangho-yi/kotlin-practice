@@ -37,11 +37,27 @@ fun 예제2() {
         return result
     }
 
-    // fun Int.max 는 파일 맨 아래로 옮김 (object 안의 확장 함수는 Int::max 로 참조할 수 없음)
-
     val numbers = intArrayOf(1, 2, 3, 4, 5)
     println(aggregate(numbers, Int::max))
 }
+
+/**
+ * 수신 객체 지정 람다가 이름 없는 확장 함수라고도 불리는 이유
+ *
+ */
+fun 예제3() {
+    // 1. 확장 함수: 이름이 있음
+    fun String.shout(): String = this.uppercase() + "!"
+
+    // 2. 수신 객체 지정 람다: 이름 없이 값으로 다룸
+    val shout: String.() -> String = { this.uppercase() + "!" }   // this 생략 가능
+
+    "안녕하신가".shout()
+    // shout("하이")
+
+
+}
+
 
 fun main() {
     예제1()

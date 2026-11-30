@@ -29,17 +29,29 @@ fun 예제1() {
         return sb.toString()
     }
 
-    val a = lambda { sb -> sb.append("Hello, Kotlin") }
+    val a = lambda { sb ->
+        sb.append("Hello ")
+        sb.append("Kotlin")
+    }
 
     println(a)
+}
 
+fun 예제2() {
     fun exLambda(action: StringBuilder.() -> Unit): String {
         val sb = StringBuilder()
         sb.action()
         return sb.toString()
     }
+    val b = exLambda {
+        this.append("Hello ")
+        append("Kotlin")
+    }
+
+    println(b)
 }
 
 fun main() {
     예제1()
+    예제2()
 }
