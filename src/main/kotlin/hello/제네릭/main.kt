@@ -15,6 +15,7 @@ fun 예제1() {
 
 /**
  * 제네릭은 왜 필요한걸까? 제네릭이 나오기 전에는 무엇을 했길래?
+ * @link https://github.com/gwangho-yi/posting/tree/master/programings/%EC%9E%90%EB%B0%94/%EC%A0%9C%EB%84%A4%EB%A6%AD(Generic)
  */
 fun 예제2() {
     class OldBox(val t: Any) // Any를 Object라고 할 때
